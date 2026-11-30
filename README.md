@@ -1,4 +1,10 @@
-## Hi there 👋
+
+ece engineer with a thing for building stuff..
+
+i code, build programs, experiment with machine learning
+and spend probably too much time exploring new tech.
+
+nothing particularly interesting to report. yet.
 
 <!--
 **autisticengg/autisticengg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
