@@ -1,5 +1,6 @@
+ECE Engineer
 
-i like code, build programs, experiment with machine learning
+i like to code, build programs, experiment with machine learning
 and spend probably too much time listening to music.
 
 nothing particularly interesting to report. yet.
