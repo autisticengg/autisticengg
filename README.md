@@ -1,5 +1,5 @@
 
-ece engineer with a thing for building stuff..
+ECE Engineer with a thing for building stuff..
 
 i code, build programs, experiment with machine learning
 and spend probably too much time exploring new tech.
