@@ -1,8 +1,6 @@
 
-ECE Engineer with a thing for building stuff..
-
-i code, build programs, experiment with machine learning
-and spend probably too much time exploring new tech.
+i like code, build programs, experiment with machine learning
+and spend probably too much time listening to music.
 
 nothing particularly interesting to report. yet.
 
