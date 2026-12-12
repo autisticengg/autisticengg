@@ -12,10 +12,8 @@ nothing particularly interesting to report. yet.
 
 <p align="left">
   <img src="./ece-svg.svg" alt="ECE Engineer" width="350" /><br>
-  <img src="./compiles-svg.svg" alt="If It Compiles, It Works" width="350" /><br>
+  <img src="./synap-svg.svg" alt="Building Synap" width="350" /><br>
   <img src="./new-svg.svg" alt="Userbar" width="350" /><br>
-  <img src="./borrow%20cheker.svg" alt="Fighting The Borrow Checker" width="350" /><br>
-  <img src="./zeroapi-svg.svg" alt="Zero API Wrappers" width="350" /><br>
   <img src="./127.0.01svg.svg" alt="There's No Place Like 127.0.0.1" width="350" />
 </p>
 
