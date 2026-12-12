@@ -5,7 +5,18 @@ and spend probably too much time listening to music.
 
 nothing particularly interesting to report. yet.
 
+
+
+<p align="left">
+  <img src="./ece-svg.svg" alt="ECE Engineer" width="400" /><br>
+  <img src="./new-svg.svg" alt="Userbar" width="400" /><br>
+  <img src="./borrow%20cheker.svg" alt="Fighting The Borrow Checker" width="400" /><br>
+  <img src="./zeroapi-svg.svg" alt="Zero API Wrappers" width="400" /><br>
+  <img src="./127.0.01svg.svg" alt="There's No Place Like 127.0.0.1" width="400" />
+</p>
+
+
 <p align="center">
-  <img src="./desk_transparent_clean.png" width="1000">
+  <img src="./desk_transparent_clean.png" width="1500">
 </p>
 
