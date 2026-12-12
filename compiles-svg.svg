@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="20" viewBox="0 0 350 20">
+  <defs>
+    
+    <linearGradient id="comp-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#071124" />
+      <stop offset="50%" stop-color="#0f254a" />
+      <stop offset="100%" stop-color="#09152b" />
+    </linearGradient>
+
+    
+    <pattern id="hex-grid" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="3" height="2" fill="#38bdf8" fill-opacity="0.03" />
+      <rect x="3" y="2" width="3" height="2" fill="#38bdf8" fill-opacity="0.03" />
+    </pattern>
+
+    
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.09" />
+      <stop offset="50%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.34" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes build-bar {
+      0%, 15% { width: 2px; fill: #38bdf8; }
+      55% { width: 14px; fill: #38bdf8; }
+      65%, 100% { width: 14px; fill: #22ff66; }
+    }
+    @keyframes check-pop {
+      0%, 60% { opacity: 0; }
+      68%, 100% { opacity: 1; }
+    }
+    .progress { animation: build-bar 2.6s steps(7) infinite; }
+    .check { animation: check-pop 2.6s infinite; }
+    .label {
+      font-family: "Courier New", Consolas, monospace;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+  </style>
+
+  
+  <rect width="350" height="20" fill="url(#comp-bg)" />
+  <rect width="350" height="20" fill="url(#hex-grid)" />
+
+  
+  <g>
+    
+    <rect x="8" y="5" width="18" height="10" fill="#1e3a8a" />
+    <rect x="9" y="6" width="16" height="8" fill="#040914" />
+    
+    <rect class="progress" x="10" y="8" width="14" height="4" />
+
+    
+    <g class="check" fill="#22ff66">
+      <rect x="30" y="10" width="2" height="2" />
+      <rect x="32" y="12" width="2" height="2" />
+      <rect x="34" y="10" width="2" height="2" />
+      <rect x="36" y="8" width="2" height="2" />
+      <rect x="38" y="6" width="2" height="2" />
+    </g>
+  </g>
+
+  
+  <text x="342" y="14" text-anchor="end" fill="#030712" class="label">IF IT COMPILES, IT WORKS</text>
+  <text x="341" y="13" text-anchor="end" fill="#ffffff" class="label">IF IT COMPILES, IT WORKS</text>
+
+  
+  <rect width="350" height="20" fill="url(#gloss)" />
+  <rect x="0.5" y="0.5" width="349" height="19" fill="none" stroke="#000000" stroke-width="1" />
+</svg>
