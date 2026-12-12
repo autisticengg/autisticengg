@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="20" viewBox="0 0 350 20">
+  <defs>
+    
+    <linearGradient id="pcb-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#051c12" />
+      <stop offset="50%" stop-color="#0a3322" />
+      <stop offset="100%" stop-color="#062115" />
+    </linearGradient>
+
+    
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.10" />
+      <stop offset="50%" stop-color="#000000" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.32" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes pulse-led {
+      0%, 100% { fill: #22ff66; opacity: 1; }
+      50% { fill: #0d5c26; opacity: 0.45; }
+    }
+    @keyframes signal-flow {
+      0% { stroke-dashoffset: 24; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .led {
+      animation: pulse-led 1.4s infinite;
+    }
+    .trace-pulse {
+      stroke-dasharray: 4 20;
+      animation: signal-flow 1.8s linear infinite;
+    }
+    .label {
+      font-family: "Courier New", Consolas, monospace;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1.2px;
+    }
+  </style>
+
+  
+  <rect width="350" height="20" fill="url(#pcb-bg)" />
+
+  
+  <g stroke="#124d34" stroke-width="1" fill="none">
+    <path d="M 32 6 H 68 L 74 12 H 140" />
+    <path d="M 32 14 H 54 L 60 8 H 115" />
+    <path d="M 155 4 H 190 L 196 10 H 235" />
+    <path d="M 180 16 H 220 L 226 10" />
+  </g>
+
+  
+  <path class="trace-pulse" d="M 32 6 H 68 L 74 12 H 140" stroke="#34d399" stroke-width="1" fill="none" />
+
+  
+  <g fill="#d4af37">
+    <rect x="67" y="5" width="2" height="2" />
+    <rect x="139" y="11" width="2" height="2" />
+    <rect x="114" y="7" width="2" height="2" />
+    <rect x="234" y="9" width="2" height="2" />
+  </g>
+
+  
+  <g>
+    
+    <rect x="11" y="2" width="2" height="2" fill="#facc15" />
+    <rect x="15" y="2" width="2" height="2" fill="#facc15" />
+    <rect x="19" y="2" width="2" height="2" fill="#facc15" />
+    <rect x="23" y="2" width="2" height="2" fill="#facc15" />
+
+    
+    <rect x="11" y="16" width="2" height="2" fill="#facc15" />
+    <rect x="15" y="16" width="2" height="2" fill="#facc15" />
+    <rect x="19" y="16" width="2" height="2" fill="#facc15" />
+    <rect x="23" y="16" width="2" height="2" fill="#facc15" />
+
+    
+    <rect x="9" y="4" width="18" height="12" fill="#1e293b" />
+    <rect x="10" y="5" width="16" height="10" fill="#0f172a" />
+
+    
+    <rect x="9" y="9" width="2" height="2" fill="#334155" />
+
+    
+    <rect class="led" x="21" y="7" width="3" height="3" />
+    
+    <rect x="13" y="7" width="6" height="6" fill="#334155" />
+    <rect x="14" y="8" width="4" height="4" fill="#475569" />
+  </g>
+
+  
+  <text x="342" y="14" text-anchor="end" fill="#020d08" class="label">ECE ENGINEER</text>
+  <text x="341" y="13" text-anchor="end" fill="#ffffff" class="label">ECE ENGINEER</text>
+
+  
+  <rect width="350" height="20" fill="url(#gloss)" />
+  <rect x="0.5" y="0.5" width="349" height="19" fill="none" stroke="#000000" stroke-width="1" />
+</svg>
