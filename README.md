@@ -6,9 +6,9 @@
 
 ### Hey, I'm MAK 👾
 
-#### just a nerd tinkering with systems, writing code, messing with ML, playing CS & MW, and listening to too much music.
+just a nerd tinkering with systems, writing code, messing with ML, playing CS & MW, and listening to too much music.
 
-#### probably debugging something I broke.
+probably debugging something I broke.
 
 ##
 
