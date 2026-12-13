@@ -12,7 +12,7 @@ probably debugging something I broke.
 
 ##
 
-<p align="center">
+<p align="left">
   <img src="./ece-svg.svg" alt="ECE Engineer" width="400" />&nbsp;
   <img src="./caffinenew-svg.svg" alt="Caffeine to Code" width="400" /><br>
   <img src="./claude-review.svg" alt="Building Synap" width="400" />&nbsp;
