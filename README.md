@@ -4,7 +4,7 @@
 
 ##
 
-### Hey, I'm Musab 👾
+### Hey, I'm MAK 👾
 
 #### just a nerd tinkering with systems, writing code, messing with ML, playing CS & MW, and listening to too much music.
 
