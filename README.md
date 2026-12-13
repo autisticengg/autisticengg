@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="./ece-svg.svg" alt="ECE Engineer" width="400" />&nbsp;
-  <img src="./CAFFINE-svg.svg" alt="Caffeine to Code" width="400" /><br>
+  <img src="./caffinenew-svg.svg" alt="Caffeine to Code" width="400" /><br>
   <img src="./claude-review.svg" alt="Building Synap" width="400" />&nbsp;
   <img src="./compiles-svg.svg" alt="Compiles" width="400" /><br>
   <img src="./new-svg.svg" alt="I Live In The Terminal" width="400" />&nbsp;
