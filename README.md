@@ -4,7 +4,7 @@
 
 ##
 
-#### ECE Engineer | Software & Systems
+### Hey, I'm Musab 👾
 
 
 I like to code, build programs, f#ck around with machine learning
