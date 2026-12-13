@@ -13,12 +13,12 @@
 ##
 
 <p align="center">
-  <img src="./ece-svg.svg" alt="ECE Engineer" width="450" />&nbsp;
-  <img src="./CAFFINE-svg.svg" alt="Caffeine to Code" width="450" /><br>
-  <img src="./synap-svg.svg" alt="Building Synap" width="450" />&nbsp;
-  <img src="./compiles-svg.svg" alt="Compiles" width="450" /><br>
-  <img src="./new-svg.svg" alt="I Live In The Terminal" width="450" />&nbsp;
-  <img src="./127.0.01svg.svg" alt="There's No Place Like 127.0.0.1" width="450" />
+  <img src="./ece-svg.svg" alt="ECE Engineer" width="400" />&nbsp;
+  <img src="./CAFFINE-svg.svg" alt="Caffeine to Code" width="400" /><br>
+  <img src="./synap-svg.svg" alt="Building Synap" width="400" />&nbsp;
+  <img src="./compiles-svg.svg" alt="Compiles" width="400" /><br>
+  <img src="./new-svg.svg" alt="I Live In The Terminal" width="400" />&nbsp;
+  <img src="./127.0.01svg.svg" alt="There's No Place Like 127.0.0.1" width="400" />
 </p>
 
 <p align="center">
