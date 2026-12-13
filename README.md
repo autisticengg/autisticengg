@@ -6,11 +6,9 @@
 
 ### Hey, I'm Musab 👾
 
+#### just a nerd tinkering with systems, writing code, messing with ML, playing CS & MW, and listening to too much music.
 
-I like to code, build programs, f#ck around with machine learning
-and spend probably too much time playing counter strike and listening to music.
-
-nothing particularly interesting to report. yet.
+#### probably debugging something I broke.
 
 ##
 
