@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="20" viewBox="0 0 350 20">
+  <defs>
+    <linearGradient id="caf-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a110b" />
+      <stop offset="55%" stop-color="#362214" />
+      <stop offset="100%" stop-color="#21140c" />
+    </linearGradient>
+    <pattern id="caf-dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="1" height="1" fill="#d97706" fill-opacity="0.14" />
+    </pattern>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="50%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.34" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .label {
+      font-family: "Courier New", Consolas, monospace;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    @keyframes steam-rise {
+      0%, 100% { transform: translateY(0); opacity: 0.9; }
+      50% { transform: translateY(-2px); opacity: 0.3; }
+    }
+    .steam {
+      animation: steam-rise 1.4s ease-in-out infinite;
+    }
+  </style>
+
+  <rect width="350" height="20" fill="url(#caf-bg)" />
+  <rect width="350" height="20" fill="url(#caf-dots)" />
+
+  
+  <g>
+    
+    <g class="steam" fill="#e2e8f0">
+      <rect x="11" y="3" width="1" height="3" />
+      <rect x="15" y="2" width="1" height="4" />
+    </g>
+    
+    <rect x="9" y="7" width="9" height="9" fill="#f8fafc" />
+    <rect x="18" y="9" width="3" height="5" fill="#cbd5e1" />
+    <rect x="18" y="10" width="2" height="3" fill="#1a110b" />
+    
+    <rect x="10" y="7" width="7" height="2" fill="#78350f" />
+  </g>
+
+  <text x="342" y="14" text-anchor="end" fill="#0a0604" class="label">CAFFEINE -&gt; CODE</text>
+  <text x="341" y="13" text-anchor="end" fill="#ffffff" class="label">CAFFEINE -&gt; CODE</text>
+
+  <rect width="350" height="20" fill="url(#gloss)" />
+  <rect x="0.5" y="0.5" width="349" height="19" fill="none" stroke="#000000" stroke-width="1" />
+</svg>
