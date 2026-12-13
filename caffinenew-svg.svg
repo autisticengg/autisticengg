@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="20" viewBox="0 0 350 20">
+  <defs>
+    
+    <linearGradient id="cup-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140802" />
+      <stop offset="100%" stop-color="#291206" />
+    </linearGradient>
+
+    
+    <linearGradient id="liquid-coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#92400e" />
+      <stop offset="35%" stop-color="#5c2808" />
+      <stop offset="100%" stop-color="#2b1103" />
+    </linearGradient>
+
+    
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="50%" stop-color="#000000" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.32" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .label {
+      font-family: "Courier New", Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: bold;
+      letter-spacing: 0.7px;
+    }
+    @keyframes wave-flow-front {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-40px); }
+    }
+    @keyframes wave-flow-back {
+      0% { transform: translateX(-40px); }
+      100% { transform: translateX(0); }
+    }
+    @keyframes steam-rise {
+      0% { transform: translateY(0); opacity: 0.95; }
+      100% { transform: translateY(-3px); opacity: 0.15; }
+    }
+    @keyframes bubble-pop {
+      0%, 100% { opacity: 0.9; transform: translateY(0); }
+      50% { opacity: 0.25; transform: translateY(-1px); }
+    }
+    .wave-front { animation: wave-flow-front 1.4s linear infinite; }
+    .wave-back { animation: wave-flow-back 2.1s linear infinite; }
+    .steam { animation: steam-rise 1.1s steps(2, end) infinite; }
+    .bubble { animation: bubble-pop 1.3s steps(1, end) infinite; }
+  </style>
+
+  
+  <rect width="350" height="20" fill="url(#cup-bg)" />
+
+  
+  <g class="wave-back">
+    <path d="M0 7 H10 V6 H20 V7 H30 V8 H40 V7 H50 V6 H60 V7 H70 V8 H80 V7 H90 V6 H100 V7 H110 V8 H120 V7 H130 V6 H140 V7 H150 V8 H160 V7 H170 V6 H180 V7 H190 V8 H200 V7 H210 V6 H220 V7 H230 V8 H240 V7 H250 V6 H260 V7 H270 V8 H280 V7 H290 V6 H300 V7 H310 V8 H320 V7 H330 V6 H340 V7 H350 V8 H360 V7 H370 V6 H380 V7 H390 V20 H0 Z" fill="#451a03" />
+  </g>
+
+  
+  <g class="wave-front">
+    <path d="M0 9 H10 V10 H20 V9 H30 V8 H40 V9 H50 V10 H60 V9 H70 V8 H80 V9 H90 V10 H100 V9 H110 V8 H120 V9 H130 V10 H140 V9 H150 V8 H160 V9 H170 V10 H180 V9 H190 V8 H200 V9 H210 V10 H220 V9 H230 V8 H240 V9 H250 V10 H260 V9 H270 V8 H280 V9 H290 V10 H300 V9 H310 V8 H320 V9 H330 V10 H340 V9 H350 V8 H360 V9 H370 V10 H380 V9 H390 V20 H0 Z" fill="url(#liquid-coffee)" />
+    <path d="M0 8 H10 V9 H20 V8 H30 V7 H40 V8 H50 V9 H60 V8 H70 V7 H80 V8 H90 V9 H100 V8 H110 V7 H120 V8 H130 V9 H140 V8 H150 V7 H160 V8 H170 V9 H180 V8 H190 V7 H200 V8 H210 V9 H220 V8 H230 V7 H240 V8 H250 V9 H260 V8 H270 V7 H280 V8 H290 V9 H300 V8 H310 V7 H320 V8 H330 V9 H340 V8 H350 V7 H360 V8 H370 V9 H380 V8 H390" fill="none" stroke="#d97706" stroke-width="1" />
+  </g>
+
+  
+  <g fill="#fbbf24" class="bubble">
+    <rect x="44" y="11" width="1" height="1" />
+    <rect x="92" y="13" width="2" height="1" />
+    <rect x="148" y="10" width="1" height="1" />
+    <rect x="205" y="12" width="1" height="1" />
+    <rect x="268" y="11" width="2" height="1" />
+  </g>
+
+  
+  <g>
+    <g class="steam" fill="#fef3c7">
+      <rect x="11" y="4" width="1" height="2" />
+      <rect x="14" y="3" width="1" height="3" />
+      <rect x="17" y="4" width="1" height="2" />
+    </g>
+    <rect x="10" y="8" width="9" height="8" fill="#ffffff" />
+    <rect x="11" y="9" width="7" height="2" fill="#92400e" />
+    <rect x="19" y="10" width="2" height="4" fill="none" stroke="#ffffff" stroke-width="1" />
+  </g>
+
+  
+  <text x="342" y="14" text-anchor="end" fill="#000000" class="label">CAFFEINE -&gt; CODE</text>
+  <text x="341" y="13" text-anchor="end" fill="#ffffff" class="label">CAFFEINE -&gt; CODE</text>
+
+  
+  <rect width="350" height="20" fill="url(#gloss)" />
+  <rect x="0.5" y="0.5" width="349" height="19" fill="none" stroke="#000000" stroke-width="1" />
+</svg>
