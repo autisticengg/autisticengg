@@ -5,11 +5,16 @@
 ##
 ### Hey, I'm MUSAB 👾
 
-just a nerd tinkering with systems, writing code, messing with ML, playing CS & MW, and listening to too much music.
+I love tinkering with systems, writing code, messing with ML, playing CS & MW, and listening to too much music.
 
 
-##
+**Authoring @[mopper](https://github.com/c0ldstart/mopper)** 
 
+read my @[blog](https://runtimejournal.blogspot.com/)
+
+
+
+ 
 <p align="left">
   <img src="./ece-svg.svg" alt="ECE Engineer" width="350" />&nbsp;
   <img src="./caffinenew-svg.svg" alt="Caffeine to Code" width="350" /><br>
