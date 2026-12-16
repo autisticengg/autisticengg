@@ -12,7 +12,6 @@
 
 **authoring** @[mopper](https://github.com/c0ldstart/mopper)   
 
-**read my** @[blog](https://runtimejournal.blogspot.com/)
 
 
 
