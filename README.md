@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="./cyberpunk-lunar.png" width="100%" />
+  <img src="./headergit.png" width="60%" />
 </p>
 
 ##
+
 ### Hey, I'm MUSAB 👾
 
 #### I love tinkering with systems, writing code, messing with ml, playing counter strike all day, and listening to too much music.
